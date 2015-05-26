@@ -9,6 +9,8 @@ Steve:
  - [ ] Heyer et al clouds
  - [ ] Heyer et al cores
  - [ ] Wei et al
+   Database pull request: https://github.com/camelot-project/database/pull/82
+   Submitted file pull request: https://github.com/camelot-project/uploads/pull/40
 
 
 ***
