@@ -9,3 +9,5 @@
  5. If all went well, a branch should have been created and a pull request generated here: https://github.com/camelot-project/database/pulls. Click on the appropriate pull request. Go to the tab name "files changed" and check the changes (red=deleted, green=added) in the file "merged_table.ipac" make sense. If the changes look good, merge this pull request and delete the branch. If the changes to "merged_table.ipac" are not correct, or you spot an issue with formatting etc, you will need to delete the branch and report an issue as above. Please also leave a comment on the branch.
 
  6. If merging and deleting the branch goes OK, the new file "merged_table.ipac" should now have the new data added and you are done. Nice! At the moment, changes are not immediately implemented on Heroku, so you will not see the new data in the query form (http://camelot-project.herokuapp.com/query_form) until someone has made a manual update.
+
+ 7. Please then check off the data you have uploaded here: https://github.com/camelot-project/database/wiki/Alpha-testing-of-uploading-to-database.
