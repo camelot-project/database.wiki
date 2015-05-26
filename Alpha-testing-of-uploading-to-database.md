@@ -4,7 +4,7 @@ Please add your list here and check it off as you've made your submissions.  If 
 
 Steve:
 
- - [ ] Swinbank et al 
+ - [x] Swinbank et al 
  - [ ] Bollato et al
  - [ ] Heyer et al clouds
  - [ ] Heyer et al cores
