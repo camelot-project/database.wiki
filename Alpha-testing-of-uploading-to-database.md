@@ -18,5 +18,6 @@ Adam:
 
 Eric:
  - [x] [Rosolowsky et al 2003ApJ...599..258R](http://adsabs.harvard.edu/abs/2003ApJ...599..258R) M33 clouds [DB PR](https://github.com/camelot-project/database/pull/86) [File PR](https://github.com/camelot-project/uploads/pull/44)
+ - [ ] [Rosolowsky et al 2007ApJ...654..240R](http://adsabs.harvard.edu/abs/2007ApJ...654..240R) M31 clouds [DB PR](https://github.com/camelot-project/database/pull/87) [File PR](https://github.com/camelot-project/uploads/pull/45)
 ***
 ####Additional feedback for future improvements
