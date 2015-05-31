@@ -16,5 +16,7 @@ Adam:
  - [x] [Ginsburg et al 2012ApJ...758L..29G](http://adsabs.harvard.edu/abs/2012ApJ...758L..29G
 ) protocluster clumps [ [DB PR](https://github.com/camelot-project/database/pull/84) ] [ [File PR](https://github.com/camelot-project/uploads/pull/42) ]
 
+Eric:
+ - [x] [Rosolowsky et al 2003ApJ...599..258R](http://adsabs.harvard.edu/abs/2003ApJ...599..258R) M33 clouds [DB PR](https://github.com/camelot-project/database/pull/86) [File PR](https://github.com/camelot-project/uploads/pull/44)
 ***
 ####Additional feedback for future improvements
