@@ -9,7 +9,7 @@ Steve:
  - [ ] Heyer et al clouds
  - [ ] Heyer et al cores
  - [ ] [Wei et al 2012ApJ...750..136W] (http://ukads.nottingham.ac.uk/abs/2012ApJ...750..136W)
-   [ [DB PR] ] (https://github.com/camelot-project/database/pull/82) [ [File PR] ](https://github.com/camelot-project/uploads/pull/40)
+   [ [DB PR] ] (https://github.com/camelot-project/database/pull/90) [ [File PR] ](https://github.com/camelot-project/uploads/pull/48)
 
 Adam:
  - [x] [Ginsburg et al 2012ApJ...758L..29G](http://adsabs.harvard.edu/abs/2012ApJ...758L..29G
