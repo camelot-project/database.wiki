@@ -5,7 +5,7 @@ Please add your list here and check it off as you've made your submissions.  If 
 Steve:
 
  - [x] Swinbank et al 
- - [ ] Bollato et al 2008ApJ...686..948B (http://ukads.nottingham.ac.uk/abs/2008ApJ...686..948B) [DB PR] (https://github.com/camelot-project/database/pull/89) [File PR] (https://github.com/camelot-project/uploads/pull/47)
+ - [ ] [Bollato et al 2008ApJ...686..948B] (http://ukads.nottingham.ac.uk/abs/2008ApJ...686..948B) [DB PR] (https://github.com/camelot-project/database/pull/89) [File PR] (https://github.com/camelot-project/uploads/pull/47)
  - [ ] Heyer et al clouds
  - [ ] Heyer et al cores
  - [ ] Wei et al: 2012ApJ...750..136W
