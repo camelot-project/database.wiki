@@ -8,9 +8,8 @@ Steve:
  - [ ] [Bollato et al 2008ApJ...686..948B] (http://ukads.nottingham.ac.uk/abs/2008ApJ...686..948B) [ [DB PR] ] (https://github.com/camelot-project/database/pull/89) [ [File PR] ] (https://github.com/camelot-project/uploads/pull/47)
  - [ ] Heyer et al clouds
  - [ ] Heyer et al cores
- - [ ] Wei et al: 2012ApJ...750..136W
-   Database pull request: https://github.com/camelot-project/database/pull/82
-   Submitted file pull request: https://github.com/camelot-project/uploads/pull/40
+ - [ ] [Wei et al 2012ApJ...750..136W] (http://ukads.nottingham.ac.uk/abs/2012ApJ...750..136W)
+   [ [DB PR] ] (https://github.com/camelot-project/database/pull/82) [ [File PR] ](https://github.com/camelot-project/uploads/pull/40)
 
 Adam:
  - [x] [Ginsburg et al 2012ApJ...758L..29G](http://adsabs.harvard.edu/abs/2012ApJ...758L..29G
