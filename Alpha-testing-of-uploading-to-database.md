@@ -4,7 +4,8 @@ Please add your list here and check it off as you've made your submissions.  If 
 
 Steve:
 
- - [x] Swinbank et al 
+ - [x] [Swinbank et al 2010Natur.464..733S] (http://ukads.nottingham.ac.uk/abs/2010Natur.464..733S) 
+ - [x] [Bollato et al 2008ApJ...686..948B] (http://ukads.nottingham.ac.uk/abs/2008ApJ...686..948B) [ [DB PR] ] (https://github.com/camelot-project/database/pull/81) [ [File PR] ] (https://github.com/camelot-project/uploads/pull/39)
  - [x] [Bollato et al 2008ApJ...686..948B] (http://ukads.nottingham.ac.uk/abs/2008ApJ...686..948B) [ [DB PR] ] (https://github.com/camelot-project/database/pull/89) [ [File PR] ] (https://github.com/camelot-project/uploads/pull/47)
  - [ ] Heyer et al clouds
  - [ ] Heyer et al cores
