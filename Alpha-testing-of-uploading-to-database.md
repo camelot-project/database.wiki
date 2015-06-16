@@ -21,3 +21,8 @@ Eric:
 
 ***
 ####Additional feedback for future improvements
+
+ - [ ] [Plotting tracks in parameter space for simulations](https://github.com/camelot-project/frontend/issues/87)
+ - [ ] [Alternates for plot labels](https://github.com/camelot-project/frontend/issues/42)
+ - [ ] [Clickable interactive plots](https://github.com/camelot-project/frontend/issues/35)
+ 
